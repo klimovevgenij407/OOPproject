@@ -1,0 +1,42 @@
+{
+  "maxRounds": 100,
+  "hexes": [
+    { "id": "h1", "terrain": "Mountains", "number": 6 },
+    { "id": "h2", "terrain": "Forest", "number": 5 },
+    { "id": "h3", "terrain": "Pasture", "number": 9 },
+    { "id": "h4", "terrain": "Hills", "number": 4 },
+    { "id": "h5", "terrain": "Fields", "number": 8 },
+    { "id": "h6", "terrain": "Forest", "number": 10 },
+    { "id": "h7", "terrain": "Pasture", "number": 3 }
+  ],
+  "nodes": [
+    { "id": "n1", "adjacentHexIds": ["h4"], "neighborNodeIds": ["n2", "n4"] },
+    { "id": "n2", "adjacentHexIds": ["h4"], "neighborNodeIds": ["n1", "n5"] },
+    { "id": "n3", "adjacentHexIds": ["h5"], "neighborNodeIds": ["n4", "n7"] },
+    { "id": "n4", "adjacentHexIds": ["h4", "h5"], "neighborNodeIds": ["n1", "n3", "n8"] },
+    { "id": "n5", "adjacentHexIds": ["h3", "h4"], "neighborNodeIds": ["n2", "n6", "n9"] },
+    { "id": "n6", "adjacentHexIds": ["h3"], "neighborNodeIds": ["n5", "n10"] },
+    { "id": "n7", "adjacentHexIds": ["h5"], "neighborNodeIds": ["n3", "n11"] },
+    { "id": "n8", "adjacentHexIds": ["h1", "h4", "h5"], "neighborNodeIds": ["n4", "n9", "n12"] },
+    { "id": "n9", "adjacentHexIds": ["h1", "h3", "h4"], "neighborNodeIds": ["n5", "n8", "n13"] },
+    { "id": "n10", "adjacentHexIds": ["h3"], "neighborNodeIds": ["n6", "n14"] },
+    { "id": "n11", "adjacentHexIds": ["h5", "h6"], "neighborNodeIds": ["n7", "n12", "n15"] },
+    { "id": "n12", "adjacentHexIds": ["h1", "h5", "h6"], "neighborNodeIds": ["n8", "n11", "n16"] },
+    { "id": "n13", "adjacentHexIds": ["h1", "h2", "h3"], "neighborNodeIds": ["n9", "n14", "n17"] },
+    { "id": "n14", "adjacentHexIds": ["h2", "h3"], "neighborNodeIds": ["n10", "n13", "n18"] },
+    { "id": "n15", "adjacentHexIds": ["h6"], "neighborNodeIds": ["n11", "n19"] },
+    { "id": "n16", "adjacentHexIds": ["h1", "h6", "h7"], "neighborNodeIds": ["n12", "n17", "n20"] },
+    { "id": "n17", "adjacentHexIds": ["h1", "h2", "h7"], "neighborNodeIds": ["n13", "n16", "n21"] },
+    { "id": "n18", "adjacentHexIds": ["h2"], "neighborNodeIds": ["n14", "n22"] },
+    { "id": "n19", "adjacentHexIds": ["h6"], "neighborNodeIds": ["n15", "n20"] },
+    { "id": "n20", "adjacentHexIds": ["h6", "h7"], "neighborNodeIds": ["n16", "n19", "n23"] },
+    { "id": "n21", "adjacentHexIds": ["h2", "h7"], "neighborNodeIds": ["n17", "n22", "n24"] },
+    { "id": "n22", "adjacentHexIds": ["h2"], "neighborNodeIds": ["n18", "n21"] },
+    { "id": "n23", "adjacentHexIds": ["h7"], "neighborNodeIds": ["n20", "n24"] },
+    { "id": "n24", "adjacentHexIds": ["h7"], "neighborNodeIds": ["n21", "n23"] }
+  ],
+  "players": [
+    { "name": "Алиса", "initialNodeId": "n8" },
+    { "name": "Боб", "initialNodeId": "n13" }
+  ]
+}
